@@ -16,13 +16,14 @@ body {
   background: var(--sand);
   color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 12pt;
   line-height: 1.7;
-  text-align: center;
+  text-align: left;
 }
-/* Apply one typeface and centered text to every page and every site component. */
+/* Apply one typeface and left-aligned text to every page and every site component. */
 body * {
   font-family: inherit;
-  text-align: center;
+  text-align: left;
 }
 button, input, select, textarea { font: inherit; }
 ::selection { background: var(--blue); color: var(--sand-light); }
@@ -33,14 +34,14 @@ a { color: inherit; }
 .nav { display: flex; align-items: center; justify-content: space-between; min-height: 5.25rem; }
 .brand {
   color: var(--blue-dark);
-  font-size: clamp(1.55rem, 2.5vw, 2rem);
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: .04em;
   line-height: 1.15;
   text-decoration: none;
 }
 .nav-links { display: flex; gap: clamp(.7rem, 1.8vw, 1.5rem); margin: 0; padding: 0; list-style: none; }
-.nav-links a { color: var(--muted); font-size: .85rem; text-decoration: none; }
+.nav-links a { color: var(--muted); font-size: 12pt; text-decoration: none; }
 .nav-links a:hover, .nav-links a:focus-visible { color: var(--blue); }
 .menu-toggle { display: none; }
 
@@ -49,12 +50,12 @@ a { color: inherit; }
   width: min(calc(100% - 3rem), 1000px);
   margin: 0 auto;
   padding: 1.5rem 0 2rem;
-  text-align: center;
+  text-align: left;
 }
 .eyebrow {
   margin: 0 0 .5rem;
   color: var(--blue);
-  font-size: .85rem;
+  font-size: 12pt;
   font-weight: 700;
   letter-spacing: .13em;
   text-transform: uppercase;
@@ -62,7 +63,7 @@ a { color: inherit; }
 h1, h2, p { margin-top: 0; }
 h1 {
   margin: 0 0 1.25rem;
-  font-size: clamp(3rem, 7vw, 6rem);
+  font-size: 16px;
   font-weight: 400;
   letter-spacing: -.05em;
   line-height: 1.05;
@@ -71,15 +72,15 @@ h1 {
   max-width: 900px;
   margin-inline: auto;
   color: var(--muted);
-  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
-  text-align: center;
+  font-size: 12pt;
+  text-align: left;
 }
-.about-copy h1 { color: var(--ink); text-align: center; }
+.about-copy h1 { color: var(--ink); text-align: left; }
 .about-copy > p:not(.eyebrow) { margin: 0 auto 1.5rem; line-height: 1.85; }
 .avatar-frame {
   width: 120px;
   height: 120px;
-  margin: 1rem auto 1.25rem;
+  margin: 1rem 0 1.25rem;
   overflow: hidden;
   border: 2px solid var(--ink);
   border-radius: 50%;
@@ -89,12 +90,12 @@ h1 {
 .avatar-frame img { width: 100%; height: 100%; display: block; object-fit: cover; filter: grayscale(100%); }
 .footer {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   align-items: center;
   gap: 2rem;
   padding: 1.25rem 0;
   color: var(--muted);
-  font-size: .9rem;
+  font-size: 12pt;
 }
 .footer p { margin-bottom: 0; }
 .footer a { color: var(--blue-dark); text-decoration: none; }
@@ -102,9 +103,10 @@ h1 {
 .page-main { padding: 1.5rem 0 2rem; }
 .page-content { max-width: 850px; margin-inline: auto; }
 .page-content h1 { margin-bottom: 1rem; }
-.concept { color: var(--muted); font-size: clamp(1.2rem, 2.2vw, 1.6rem); line-height: 1.85; }
-.citation-entry { margin: 2rem auto; }
-.citation-entry h2 { margin-bottom: .5rem; }
+.concept { color: var(--muted); font-size: 12pt; line-height: 1.85; }
+.concept-subheading { font-size: 12pt; }
+.citation-entry { margin: 2rem 0; }
+.citation-entry h2 { margin-bottom: .5rem; font-size: 16px; }
 .home-return {
   position: fixed;
   right: 1.5rem;
@@ -113,7 +115,7 @@ h1 {
   padding: .75rem 1rem;
   background: var(--blue);
   color: var(--sand-light);
-  font-size: .85rem;
+  font-size: 12pt;
   font-weight: 700;
   letter-spacing: .04em;
   text-decoration: none;
@@ -128,7 +130,7 @@ h1 {
     border: 0;
     background: transparent;
     color: var(--blue-dark);
-    font-size: .85rem;
+    font-size: 12pt;
     font-weight: 700;
     letter-spacing: .08em;
     text-transform: uppercase;
@@ -153,12 +155,12 @@ h1 {
   .nav-links a { display: block; padding: .65rem 0; }
   .about-home { padding: 1rem 0 1.5rem; }
   .page-main { padding: 1rem 0 1.5rem; }
-  .footer { flex-direction: column; gap: .35rem; }
+  .footer { flex-direction: column; align-items: flex-start; gap: .35rem; }
   .home-return { right: 1rem; bottom: 1rem; }
 }
 
 @media (max-width: 480px) {
   .avatar-frame { width: 104px; height: 104px; }
-  .about-copy { font-size: 1.05rem; }
+  .about-copy { font-size: 12pt; }
   .home-return { position: static; display: inline-block; margin: 0 0 1rem; }
 }
